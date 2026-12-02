@@ -1,6 +1,6 @@
 {
   "createdAt": "2026-12-02T01:11:16.707Z",
-  "currentNodeId": "evaluate_review",
+  "currentNodeId": "validate_followups",
   "graphFile": "/vercel/sandbox/alephic-envoy/scripts/attractor/pipelines/ticket-complete.ir.json",
   "nodeStates": {
     "start": {
@@ -905,12 +905,187 @@
         "inputTokens": 12,
         "outputTokens": 1768
       }
+    },
+    "evaluate_review": {
+      "completedAt": "2026-12-02T01:27:56.333Z",
+      "nodeId": "evaluate_review",
+      "artifacts": [
+        {
+          "agentRunId": "02f7ebb0-59d3-43ff-bb13-8c41e886a881",
+          "attemptNumber": 0,
+          "files": [
+            {
+              "contentType": "application/octet-stream",
+              "relativePath": "stdout.raw",
+              "sha256": "bcac8c44c647666612757a0a4ade02dfa794d2db5d3cd79f69249ddb23f72fb8",
+              "sizeBytes": 342911
+            },
+            {
+              "contentType": "application/octet-stream",
+              "relativePath": "stderr.raw",
+              "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+              "sizeBytes": 0
+            },
+            {
+              "contentType": "application/json",
+              "relativePath": "claude-raw-bodies/596eb449-2865-4cad-8153-2148e307b653.request.json",
+              "sha256": "bd3ff6cc3e675d854304dec882c8be71e9828e9fa3a56ed1822cdb6209f206a1",
+              "sizeBytes": 4670
+            },
+            {
+              "contentType": "application/json",
+              "relativePath": "claude-raw-bodies/66b87a83-678a-4c63-a6e7-7e5e4104200b.request.json",
+              "sha256": "44d0bfd6d3ec36a8fe245a922541be746b07ba6a912ed0f6d6405e3c8b4ada6f",
+              "sizeBytes": 25447
+            },
+            {
+              "contentType": "application/json",
+              "relativePath": "claude-raw-bodies/6a2df3e0-511f-4fab-8db4-506344e3bf58.request.json",
+              "sha256": "3f0d449ee3765609a62825b0e7b338cddf4d8c2a3d95f19c5e53a6eef3b50eb3",
+              "sizeBytes": 1880
+            },
+            {
+              "contentType": "application/json",
+              "relativePath": "claude-raw-bodies/6db0f25a-853e-4f3d-9044-977c95816297.request.json",
+              "sha256": "655915569621a40b74675be7f431f708189bbb4489d469603e1a97fe17a6af75",
+              "sizeBytes": 24368
+            },
+            {
+              "contentType": "application/json",
+              "relativePath": "claude-raw-bodies/8691d376-5307-40f1-a7b6-b630fdc16d2f.request.json",
+              "sha256": "430dd319bbea386dc891c3409b9a7755db6e6c5a98c0228ea74d2e503e317a55",
+              "sizeBytes": 2369
+            },
+            {
+              "contentType": "application/json",
+              "relativePath": "claude-raw-bodies/9e31ce86-865e-464b-84ce-b8b1bf4465e6.request.json",
+              "sha256": "2633e13a6f549fc8adf48c70ae7f3d15cbfd7b25a6ddfca760e60e2f458d7ae8",
+              "sizeBytes": 1977
+            },
+            {
+              "contentType": "application/json",
+              "relativePath": "claude-raw-bodies/a0b43a5b-3ea5-4213-bfa1-161ec739c757.request.json",
+              "sha256": "61fd1493111ac83ce71d3bbf698e70e8874874a00384e52470ed06c175482ae3",
+              "sizeBytes": 96193
+            },
+            {
+              "contentType": "application/json",
+              "relativePath": "claude-raw-bodies/c2b2f1e7-6529-4db4-bd66-4276a034e04c.request.json",
+              "sha256": "30677daf2443c0714ea6168f4e76d4ea72762750df407089da8d3cacf3d2a575",
+              "sizeBytes": 2128
+            },
+            {
+              "contentType": "application/json",
+              "relativePath": "claude-raw-bodies/dfa4aa43-46b5-44bd-b086-df69de7138ac.request.json",
+              "sha256": "4430bce81ef75d66d24f49f22d9ae73597d55452dd5a16a084cb8a1d3c474bcf",
+              "sizeBytes": 4629
+            },
+            {
+              "contentType": "application/json",
+              "relativePath": "claude-raw-bodies/ec59296e-06e4-4a02-9072-43bbc21d4c95.request.json",
+              "sha256": "cf718767b3ffc470e86b69c99e0f8bfe9822ba5b2517d71743b1f4814d22fdb3",
+              "sizeBytes": 3803
+            },
+            {
+              "contentType": "application/x-ndjson",
+              "relativePath": "claude-raw-bodies/index.jsonl",
+              "sha256": "b1be2e545ffeb5158fcde1eeb78dec91ff2a951cb95410054d0475fa2357bca8",
+              "sizeBytes": 4100
+            },
+            {
+              "contentType": "application/json",
+              "relativePath": "claude-raw-bodies/req_011Chc2QKma8ZDKPGLvfBdyG.response.json",
+              "sha256": "f5d324e2503df3b39252b34526465601638752d263b47596650415d81ff29a78",
+              "sizeBytes": 2868
+            },
+            {
+              "contentType": "application/json",
+              "relativePath": "claude-raw-bodies/req_011Chc2Qe1v1nXkAGT7fPPU2.response.json",
+              "sha256": "f40768b6f499e4d95494aded7d563c87993d2a8784d747d3de82d87a78518a44",
+              "sizeBytes": 2741
+            },
+            {
+              "contentType": "application/json",
+              "relativePath": "claude-raw-bodies/req_011Chc2QtixCoaVbMxCtbcZV.response.json",
+              "sha256": "6707c7518958baf71405f0ae0e95d273a728e2ec29a43ad7738940babb7076bc",
+              "sizeBytes": 29535
+            },
+            {
+              "contentType": "application/json",
+              "relativePath": "claude-raw-bodies/req_011Chc2VqUdYE8vocL7nd2BB.response.json",
+              "sha256": "09b9318abd557118659ea52c724f9971cba3cd80fcff134e044e09ad641a579e",
+              "sizeBytes": 16999
+            },
+            {
+              "contentType": "application/json",
+              "relativePath": "claude-raw-bodies/req_011Chc2YfzxdJ57AQPLV3fTF.response.json",
+              "sha256": "803ec873b4f29c6efb0181bae124676dbcdb3cd47991b321fbed70f8f213bca7",
+              "sizeBytes": 6468
+            },
+            {
+              "contentType": "application/json",
+              "relativePath": "claude-raw-bodies/req_011Chc2ZYmR3M6wWKkizigLR.response.json",
+              "sha256": "d3ecdef4b79306c031ccc47eadfbd9bc3a5ecc95e045574d7efdedf5c0aa38cb",
+              "sizeBytes": 27137
+            },
+            {
+              "contentType": "application/json",
+              "relativePath": "claude-raw-bodies/req_011Chc2eRpqs9HYWcSFjsVE5.response.json",
+              "sha256": "6809c36b4f7cb8899b4c63ba0ff276bc8a8b153863faaa32412370644b1db89a",
+              "sizeBytes": 9745
+            },
+            {
+              "contentType": "application/json",
+              "relativePath": "claude-raw-bodies/req_011Chc2frgqapCqGjDNvPfpB.response.json",
+              "sha256": "75fa018f167df07ff3f5be9535ad7eeb7ba4035d557df155693a24026ddad4a0",
+              "sizeBytes": 9854
+            },
+            {
+              "contentType": "application/json",
+              "relativePath": "claude-raw-bodies/req_011Chc2hGaZ27WRb8dVGXmZH.response.json",
+              "sha256": "d911b517a3d9ec6c554e692dd027493175a5f0466e6796bfa0ca22cbd36148b3",
+              "sizeBytes": 11237
+            },
+            {
+              "contentType": "application/json",
+              "relativePath": "claude-raw-bodies/req_011Chc2izJ4eE9J6m65hk8ZW.response.json",
+              "sha256": "bebb6b973f0319a7f022a345fbadfd8a3cc03488a32f4d75558c0ff90c1c8506",
+              "sizeBytes": 5531
+            },
+            {
+              "contentType": "application/json",
+              "relativePath": "manifest.json",
+              "sha256": "25185b0247acbe8eb787cbc3a4f42390f59c4a70710ec25e9b1687c7dd181fc1",
+              "sizeBytes": 33938
+            }
+          ],
+          "localArchivePath": "/tmp/envoy/ticket-complete-AI-5574/b3eb78e84ea1-941e1b3a-df2a-42cc-8951-acdf53093037/agent-artifacts/evaluate_review/attempt-0-02f7ebb0-59d3-43ff-bb13-8c41e886a881",
+          "manifestPath": "/tmp/envoy/ticket-complete-AI-5574/b3eb78e84ea1-941e1b3a-df2a-42cc-8951-acdf53093037/agent-artifacts/evaluate_review/attempt-0-02f7ebb0-59d3-43ff-bb13-8c41e886a881/manifest.json",
+          "nodeId": "evaluate_review",
+          "pipelineId": "ticket-complete-AI-5574",
+          "runtime": "claude",
+          "sessionId": "cf41bd6a-d2dc-4ecf-891b-4942125be833",
+          "uploadStatus": "disabled"
+        }
+      ],
+      "outcome": "success",
+      "output": "I'll start by reading the review artifacts, the plan, and the branch diff.\nThe reviewer found nothing. Now I'll read the plan, the review packet, and the implementation commit message, which carries the workflow diffs.\nThe reviewer found nothing to fix, and my own check of the change agrees: no blockers and no follow-up work. This was a first pass, so there was no repair-pass report to read.\n\n**Classification:** no issues in any category. The `package.json` change has exactly the `devEngines.runtime` block the ticket asks for, matching `engines.node` at `24.x`, and the version moves to `0.22.2`. The three workflow changes in the commit message are correct:\n- Each job that runs `node` or `pnpm` gets `actions/setup-node@v7` reading `package.json` before its first such command. That covers the `test` job in `ci.yml`, `release` in `release.yml` and `version-bump` in `version-guard.yml`.\n- The `homebrew` job correctly gets no step, since it runs neither.\n- The diffs apply cleanly to this branch and to `origin/main`, which hasn't moved since the branch was cut.\n- There are no edits under `.github/`.\n- The repo's major-version pinning style is kept, and there was no pnpm cache to preserve.\n\n**Plan assumptions not yet verified:**\n- **A16 (CI runners come with Node 22):** nothing depends on this. `setup-node` installs 24 either way, and pnpm 11.1.1 doesn't fail on a Node mismatch. The check that settles it is AC8, the human-run CI check.\n- **A19 (mise reads `devEngines.runtime` after AI-5532):** mise isn't installed here, so I couldn't test it. The change doesn't depend on it: without that support, mise keeps using its global default of 24, as it does today. The check that settles it is AC9, also human-run.\n\n**Re-checks of verified assumptions, all still hold:**\n- `setup-node@v7` points at `v7.1.0`.\n- `CI=true pnpm install --frozen-lockfile` succeeds and leaves the lockfile unchanged.\n- Release `eh-v0.22.2` doesn't exist, and the version guard prints `0.22.1 -> 0.22.2`.\n- Nothing runs `npm` or `npx`. The only hits are a provider config field at `src/opencode.ts:40` and comments.\n- The diff block in the commit message is byte-exact.\n\n**Artifacts:** I removed any stale `review-fixes.md` and `review-fixes-meta.json` and wrote `.attractor/follow-up-candidates.json` with zero candidates. `test -s` and `pipeline-script validate-follow-up-candidates` both exit 0.\n\n**For the PR step:** the PR description must copy the commit message's npm/npx list (\"none found\") and the `diff` block exactly (AC6, AC7). It must also list AC8 and AC9 under Human Verification Required.\n\nSTATUS:success\n",
+      "retryCount": 0,
+      "sessionId": "cf41bd6a-d2dc-4ecf-891b-4942125be833",
+      "startedAt": "2026-12-02T01:23:30.722Z",
+      "usage": {
+        "cacheReadTokens": 569152,
+        "cacheWriteTokens": 73439,
+        "costUsd": 1.0791254,
+        "inputTokens": 20,
+        "outputTokens": 29901
+      }
     }
   },
   "parallelBranches": {},
   "pipelineId": "ticket-complete-AI-5574",
   "status": "running",
-  "updatedAt": "2026-12-02T01:23:28.753Z",
+  "updatedAt": "2026-12-02T01:27:56.334Z",
   "variables": {
     "repo.defaultBranch": "main",
     "repo.fullName": "alephic-ai/exquisite-harness",
@@ -1119,6 +1294,19 @@
         "costUsd": 0.24070080000000002,
         "inputTokens": 12,
         "outputTokens": 1768
+      },
+      "visits": 1
+    },
+    "evaluate_review": {
+      "handler": "codergen",
+      "outcome": "success",
+      "totalDurationMs": 265611,
+      "usage": {
+        "cacheReadTokens": 569152,
+        "cacheWriteTokens": 73439,
+        "costUsd": 1.0791254,
+        "inputTokens": 20,
+        "outputTokens": 29901
       },
       "visits": 1
     }
