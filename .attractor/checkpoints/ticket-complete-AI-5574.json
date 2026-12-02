@@ -1,0 +1,141 @@
+{
+  "createdAt": "2026-12-02T01:11:16.707Z",
+  "currentNodeId": "plan",
+  "graphFile": "/vercel/sandbox/alephic-envoy/scripts/attractor/pipelines/ticket-complete.ir.json",
+  "nodeStates": {
+    "start": {
+      "completedAt": "2026-12-02T01:11:17.078Z",
+      "nodeId": "start",
+      "outcome": "success",
+      "output": "Pipeline started",
+      "retryCount": 0,
+      "startedAt": "2026-12-02T01:11:17.078Z"
+    },
+    "scope_gate": {
+      "completedAt": "2026-12-02T01:11:24.663Z",
+      "nodeId": "scope_gate",
+      "artifacts": [
+        {
+          "agentRunId": "ed67405c-6014-42c2-bcae-ddcd6146b667",
+          "attemptNumber": 0,
+          "files": [
+            {
+              "contentType": "application/octet-stream",
+              "relativePath": "stdout.raw",
+              "sha256": "fe2ed4578ee7eebddb9b5dc401f3d58be1eb780ea83d72f6136dc24a20985487",
+              "sizeBytes": 21165
+            },
+            {
+              "contentType": "application/octet-stream",
+              "relativePath": "stderr.raw",
+              "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+              "sizeBytes": 0
+            },
+            {
+              "contentType": "application/json",
+              "relativePath": "claude-raw-bodies/a310dedb-21e5-40a3-8669-e9b53662e6fe.request.json",
+              "sha256": "9703eae758498d5249805833193dfdd1cbc63ddfd22f2c2ca7177a3b4e656ab2",
+              "sizeBytes": 5227
+            },
+            {
+              "contentType": "application/json",
+              "relativePath": "claude-raw-bodies/e38f1c91-d5ee-488d-90f7-6048838ac765.request.json",
+              "sha256": "9b0412b90fca5822665f80b6620c562f02e58f88c9e8de29d97fdc9d080dc783",
+              "sizeBytes": 83890
+            },
+            {
+              "contentType": "application/x-ndjson",
+              "relativePath": "claude-raw-bodies/index.jsonl",
+              "sha256": "edcece8eab31880b01ecbbc5a8da67b2a0eefab06b74a1e43ce0b36d0d787b86",
+              "sizeBytes": 820
+            },
+            {
+              "contentType": "application/json",
+              "relativePath": "claude-raw-bodies/req_011Chc1UGb4oA5LBJsuj3VW1.response.json",
+              "sha256": "857b524f2d172179c6eb47638bcee5335fa430fbd788ed86968f7310524cf248",
+              "sizeBytes": 1339
+            },
+            {
+              "contentType": "application/json",
+              "relativePath": "claude-raw-bodies/req_011Chc1URfGierUkvzk9xMeR.response.json",
+              "sha256": "77719298fdbbf3adc334a2be893293a66c7705b5cc6b1c4c9c90bbeea231eb33",
+              "sizeBytes": 2771
+            },
+            {
+              "contentType": "application/json",
+              "relativePath": "manifest.json",
+              "sha256": "e69701a5e42eb7a968db227f94a6536c53b12ff919c66ac6bf602ec92dc68f38",
+              "sizeBytes": 13065
+            }
+          ],
+          "localArchivePath": "/tmp/envoy/ticket-complete-AI-5574/b3eb78e84ea1-941e1b3a-df2a-42cc-8951-acdf53093037/agent-artifacts/scope_gate/attempt-0-ed67405c-6014-42c2-bcae-ddcd6146b667",
+          "manifestPath": "/tmp/envoy/ticket-complete-AI-5574/b3eb78e84ea1-941e1b3a-df2a-42cc-8951-acdf53093037/agent-artifacts/scope_gate/attempt-0-ed67405c-6014-42c2-bcae-ddcd6146b667/manifest.json",
+          "nodeId": "scope_gate",
+          "pipelineId": "ticket-complete-AI-5574",
+          "runtime": "claude",
+          "sessionId": "3f39ce8f-a135-424f-8132-8c4160fb4b95",
+          "uploadStatus": "disabled"
+        }
+      ],
+      "outcome": "success",
+      "output": "I'm letting this ticket proceed. It covers one small change, and everything it names exists in this checkout:\n\n- **`package.json`:** the root file declares `engines.node` as `\"24.x\"` and has no `devEngines` yet. It's the only `package.json` in the repo outside `node_modules`.\n- **CI files:** `.github/workflows/ci.yml`, `release.yml` and `version-guard.yml` all exist, and none of them install Node. `release.yml` runs `node -p` and pnpm on the runner's own Node.\n- **No hidden readers:** there's no `.node-version`, `.nvmrc`, Dockerfile, `docker-compose` file, `sst.config.ts` or `.husky` hooks, and no `.github/actions/` folder. Nothing else should break when the Node version moves into `package.json`.\n- **Files the run can't push:** the ticket already covers this. Envoy can't push changes under `.github/workflows/`, so the run commits only the `package.json` change and puts the exact workflow changes as `diff` blocks in the commit message and PR description.\n\nSTATUS:proceed\n",
+      "retryCount": 0,
+      "sessionId": "3f39ce8f-a135-424f-8132-8c4160fb4b95",
+      "startedAt": "2026-12-02T01:11:17.080Z",
+      "usage": {
+        "cacheReadTokens": 41469,
+        "cacheWriteTokens": 18028,
+        "costUsd": 0.1102698,
+        "inputTokens": 4,
+        "outputTokens": 591
+      }
+    }
+  },
+  "parallelBranches": {},
+  "pipelineId": "ticket-complete-AI-5574",
+  "status": "running",
+  "updatedAt": "2026-12-02T01:11:24.664Z",
+  "variables": {
+    "repo.defaultBranch": "main",
+    "repo.fullName": "alephic-ai/exquisite-harness",
+    "repo.lintCommand": "pnpm lint",
+    "repo.packageManager": "pnpm",
+    "repo.testCommand": "pnpm test",
+    "repo.verificationCommand": "echo \"Verification skipped: no verification command configured for this repository\"",
+    "branch": "laurent/ai-5574-exquisite-harness-declare-node-24-in",
+    "ticket.comments": "",
+    "ticket.description": "## Problem\n\nPart of the rollout in AI-5536 (convention: AI-5531). `exquisite-harness` declares Node with `engines.node 24.x`, and these CI files run Node: `.github/workflows/ci.yml` (runs pnpm on the runner's preinstalled Node, no Node install), `.github/workflows/release.yml` (runs pnpm and `node -p` on the runner's preinstalled Node), `.github/workflows/version-guard.yml` (runs `node -e` through `scripts/check-version-guard.sh` on the runner's preinstalled Node). The root `package.json` needs `devEngines.runtime`, the single source of truth for the Node version, and `engines.node` with the same value, so that mise (after AI-5532) and CI (`actions/setup-node`) use Node major `24`. Until then, mise ignores `engines.node` and uses its global default (24) in this repo.\n\n## Acceptance Criteria\n\n- [ ] The root `package.json` declares `\"devEngines\": { \"runtime\": { \"name\": \"node\", \"version\": \"24.x\" } }` (no `onFail`) and `engines.node` `\"24.x\"`, the same string.\n- [ ] Only the root `package.json` has `devEngines`. If another `package.json` has `engines.node` (none on 2026-11-16; re-check), set it to `\"24.x\"` too.\n- [ ] In each CI file listed above, Node comes only from `actions/setup-node` v7 (v6.3 or later reads `devEngines.runtime`) with `node-version-file: 'package.json'`: no literal `node-version:`, no `.node-version` file, and no `pnpm/setup` `runtime:`. Keep the job's pnpm store cache and the repo's action-pinning style.\n- [ ] Each job in the CI files above gets an `actions/setup-node` step before its first `pnpm` or `node` command.\n- [ ] Invariant: local dev stays on 24; CI moves from the runner's preinstalled Node (22.x today) to 24 on purpose; nothing else changes major. No build, deploy, or script path that read a changed or removed file or field breaks: before you change anything, check the Dockerfiles, `sst.config.ts`, CDK code and scripts for reads of `.node-version` or `engines.node`.\n- [ ] Rollout step: list every place that runs `npm` or `npx` on a Node that does not come from `package.json` (Dockerfile base images, `docker-compose` files, git hooks, `package.json` scripts, shell scripts, CI jobs), with its Node major, in the PR description. npm 11 fails `npm install`, `npm run` and `npx` with `EBADDEVENGINES` when the major differs from `devEngines.runtime`, in pnpm repos too. If one differs from `24`, stop and ask the repo owner; the fix (for example, a Docker base image change) goes in a separate PR that merges first.\n- [ ] Envoy run: do not change files under `.github/workflows/`. The Envoy GitHub App has no `workflows` permission, so GitHub refuses a push that changes them. Make all the other changes in the run, including composite actions under `.github/actions/`. For each workflow file that the criteria above change, put the exact change as a `diff` block in the commit message body and in the PR description. The reviewer pushes it to the PR branch before the merge. In an Envoy run, this replaces the workflow-file part of the criteria above.\n\n## Out of Scope\n\n* Changing the Node major (other than stated above), Docker images, Lambda runtimes, or the Vercel dashboard setting.\n* A `mise.toml` entry for Node; moving pnpm or other tools into mise.\n\n## Verification\n\n* PR CI passes, and its log shows that `actions/setup-node` resolved Node `24.x` from `package.json`.\n* In a fresh checkout, `mise ls --current node` shows `24.x` from `package.json` (needs `idiomatic_version_file_enable_tools` to include `node`, which `ax doctor` sets after AI-5532).\n\n## Delegability\n\n```yaml\ndesign_freedom: low\nverification_strength: medium\nsilent_failure_cost: low\ncontext_volatility: low\nrecommended_tier: medium\nrecommended_effort: medium\n```\n\n## Preferred / Fallback Commands\n\n| Capability | Preferred | Fallback |\n| -- | -- | -- |\n| Apply the change | The `bump-node` skill (AI-5535) in normalize mode with major `24`, in the current checkout. Do not clone the repo or open a PR: the runner (Envoy or `apply-to-repo`) does that. | Edit the files by hand in the current checkout |\n",
+    "ticket.id": "AI-5574",
+    "ticket.state": "Triage",
+    "ticket.title": "exquisite-harness: declare Node 24 in devEngines.runtime",
+    "ticket.url": "https://linear.app/alephic/issue/AI-5574/exquisite-harness-declare-node-24-in-devenginesruntime"
+  },
+  "nodeVisitTotals": {
+    "start": {
+      "handler": "start",
+      "outcome": "success",
+      "totalDurationMs": 0,
+      "usage": {
+        "cacheReadTokens": 0,
+        "cacheWriteTokens": 0,
+        "costUsd": 0,
+        "inputTokens": 0,
+        "outputTokens": 0
+      },
+      "visits": 1
+    },
+    "scope_gate": {
+      "handler": "codergen",
+      "outcome": "success",
+      "totalDurationMs": 7583,
+      "usage": {
+        "cacheReadTokens": 41469,
+        "cacheWriteTokens": 18028,
+        "costUsd": 0.1102698,
+        "inputTokens": 4,
+        "outputTokens": 591
+      },
+      "visits": 1
+    }
+  }
+}
