@@ -1,6 +1,6 @@
 {
   "createdAt": "2026-12-02T01:11:16.707Z",
-  "currentNodeId": "ac_verify",
+  "currentNodeId": "review_mode",
   "graphFile": "/vercel/sandbox/alephic-envoy/scripts/attractor/pipelines/ticket-complete.ir.json",
   "nodeStates": {
     "start": {
@@ -754,12 +754,26 @@
       },
       "retryCount": 0,
       "startedAt": "2026-12-02T01:23:00.972Z"
+    },
+    "ac_verify": {
+      "completedAt": "2026-12-02T01:23:03.242Z",
+      "nodeId": "ac_verify",
+      "outcome": "success",
+      "output": "BLOCKED AC #8: Verification: PR CI log shows that `actions/setup-node` resolved Node `24.x` from `package.json` (requires the reviewer to apply the workflow diff first; human-owned check). — Requires the reviewer to apply the committed workflow diff and inspect the PR CI log for setup-node resolving Node 24.x; that CI run is outside this sandbox.\nBLOCKED AC #9: Verification: in a fresh checkout, `mise ls --current node` shows `24.x` from `package.json` (needs `idiomatic_version_file_enable_tools` to include `node`, which `ax doctor` sets after AI-5532; human-owned check). — Requires AI-5532/ax doctor configuration and a fresh-checkout mise ls --current node check; this human-owned verification is outside the run.\nAll other ACs pass; the blocked ACs above are tagged for out-of-sandbox verification. Proceeding — the PR must list them under Human Verification Required.\nSTATUS:success",
+      "outputCapture": {
+        "capturedLength": 893,
+        "lengthUnit": "utf16_code_units",
+        "originalLength": 893,
+        "truncated": false
+      },
+      "retryCount": 0,
+      "startedAt": "2026-12-02T01:23:02.849Z"
     }
   },
   "parallelBranches": {},
   "pipelineId": "ticket-complete-AI-5574",
   "status": "running",
-  "updatedAt": "2026-12-02T01:23:00.996Z",
+  "updatedAt": "2026-12-02T01:23:03.243Z",
   "variables": {
     "repo.defaultBranch": "main",
     "repo.fullName": "alephic-ai/exquisite-harness",
@@ -910,6 +924,19 @@
       "handler": "tool",
       "outcome": "success",
       "totalDurationMs": 23,
+      "usage": {
+        "cacheReadTokens": 0,
+        "cacheWriteTokens": 0,
+        "costUsd": 0,
+        "inputTokens": 0,
+        "outputTokens": 0
+      },
+      "visits": 1
+    },
+    "ac_verify": {
+      "handler": "tool",
+      "outcome": "success",
+      "totalDurationMs": 393,
       "usage": {
         "cacheReadTokens": 0,
         "cacheWriteTokens": 0,
