@@ -1,6 +1,6 @@
 {
   "createdAt": "2026-12-02T01:11:16.707Z",
-  "currentNodeId": "plan_size_gate",
+  "currentNodeId": "plan_review_gate",
   "graphFile": "/vercel/sandbox/alephic-envoy/scripts/attractor/pipelines/ticket-complete.ir.json",
   "nodeStates": {
     "start": {
@@ -614,12 +614,26 @@
       },
       "retryCount": 0,
       "startedAt": "2026-12-02T01:18:27.655Z"
+    },
+    "plan_size_gate": {
+      "completedAt": "2026-12-02T01:18:30.479Z",
+      "nodeId": "plan_size_gate",
+      "outcome": "success",
+      "output": "",
+      "outputCapture": {
+        "capturedLength": 0,
+        "lengthUnit": "utf16_code_units",
+        "originalLength": 0,
+        "truncated": false
+      },
+      "retryCount": 0,
+      "startedAt": "2026-12-02T01:18:30.196Z"
     }
   },
   "parallelBranches": {},
   "pipelineId": "ticket-complete-AI-5574",
   "status": "running",
-  "updatedAt": "2026-12-02T01:18:28.326Z",
+  "updatedAt": "2026-12-02T01:18:30.480Z",
   "variables": {
     "repo.defaultBranch": "main",
     "repo.fullName": "alephic-ai/exquisite-harness",
@@ -679,6 +693,19 @@
       "handler": "tool",
       "outcome": "success",
       "totalDurationMs": 670,
+      "usage": {
+        "cacheReadTokens": 0,
+        "cacheWriteTokens": 0,
+        "costUsd": 0,
+        "inputTokens": 0,
+        "outputTokens": 0
+      },
+      "visits": 1
+    },
+    "plan_size_gate": {
+      "handler": "tool",
+      "outcome": "success",
+      "totalDurationMs": 283,
       "usage": {
         "cacheReadTokens": 0,
         "cacheWriteTokens": 0,
