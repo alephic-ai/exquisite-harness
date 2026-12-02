@@ -1,60 +1,60 @@
 {
   "acs": [
     {
-      "id": 1,
       "criterion": "The root `package.json` declares `\"devEngines\": { \"runtime\": { \"name\": \"node\", \"version\": \"24.x\" } }` (no `onFail`) and `engines.node` `\"24.x\"`, the same string.",
-      "status": "pass",
-      "evidence": "package.json node assertion prints PASS; engines.node and devEngines.runtime.version are both 24.x, with no onFail."
+      "evidence": "package.json node assertion prints PASS; engines.node and devEngines.runtime.version are both 24.x, with no onFail.",
+      "id": 1,
+      "status": "pass"
     },
     {
-      "id": 2,
       "criterion": "Only the root `package.json` has `devEngines`. If another `package.json` has `engines.node` (none on 2026-11-16; re-check), set it to `\"24.x\"` too.",
-      "status": "pass",
-      "evidence": "find . -name package.json -not -path './node_modules/*' prints only ./package.json."
+      "evidence": "find . -name package.json -not -path './node_modules/*' prints only ./package.json.",
+      "id": 2,
+      "status": "pass"
     },
     {
-      "id": 3,
       "criterion": "In each CI file listed above, Node comes only from `actions/setup-node` v7 (v6.3 or later reads `devEngines.runtime`) with `node-version-file: 'package.json'`: no literal `node-version:`, no `.node-version` file, and no `pnpm/setup` `runtime:`. Keep the job's pnpm store cache and the repo's action-pinning style. (Envoy run: delivered as exact `diff` blocks in the commit message body and PR description per criterion 7, not as committed workflow edits.)",
-      "status": "pass",
-      "evidence": "Generated workflow handoff patch has 3 files, 3 setup-node@v7 steps, and 3 node-version-file entries; git apply --check and Prettier pass."
+      "evidence": "Generated workflow handoff patch has 3 files, 3 setup-node@v7 steps, and 3 node-version-file entries; git apply --check and Prettier pass.",
+      "id": 3,
+      "status": "pass"
     },
     {
-      "id": 4,
       "criterion": "Each job in the CI files above gets an `actions/setup-node` step before its first `pnpm` or `node` command. (Envoy run: delivered via the `diff` blocks per criterion 7.)",
-      "status": "pass",
-      "evidence": "The generated patch inserts Install Node before the first pnpm/node command in ci.yml, release.yml, and version-guard.yml; all 3 hunks validate."
+      "evidence": "The generated patch inserts Install Node before the first pnpm/node command in ci.yml, release.yml, and version-guard.yml; all 3 hunks validate.",
+      "id": 4,
+      "status": "pass"
     },
     {
-      "id": 5,
       "criterion": "Invariant: local dev stays on 24; CI moves from the runner's preinstalled Node (22.x today) to 24 on purpose; nothing else changes major. No build, deploy, or script path that read a changed or removed file or field breaks: before you change anything, check the Dockerfiles, `sst.config.ts`, CDK code and scripts for reads of `.node-version` or `engines.node`.",
-      "status": "pass",
-      "evidence": "Runtime-reader scan finds no Dockerfile, docker-compose, .node-version, .nvmrc, sst/CDK/mise config, or .node-version/engines.node references outside the intended package metadata."
+      "evidence": "Runtime-reader scan finds no Dockerfile, docker-compose, .node-version, .nvmrc, sst/CDK/mise config, or .node-version/engines.node references outside the intended package metadata.",
+      "id": 5,
+      "status": "pass"
     },
     {
-      "id": 6,
       "criterion": "Rollout step: list every place that runs `npm` or `npx` on a Node that does not come from `package.json` (Dockerfile base images, `docker-compose` files, git hooks, `package.json` scripts, shell scripts, CI jobs), with its Node major, in the PR description. npm 11 fails `npm install`, `npm run` and `npx` with `EBADDEVENGINES` when the major differs from `devEngines.runtime`, in pnpm repos too. If one differs from `24`, stop and ask the repo owner; the fix (for example, a Docker base image change) goes in a separate PR that merges first.",
-      "status": "pass",
-      "evidence": "Repository command-pattern scan prints 'no npm/npx execution commands'; the commit body records none found."
+      "evidence": "Repository command-pattern scan prints 'no npm/npx execution commands'; the commit body records none found.",
+      "id": 6,
+      "status": "pass"
     },
     {
-      "id": 7,
       "criterion": "Envoy run: do not change files under `.github/workflows/`. The Envoy GitHub App has no `workflows` permission, so GitHub refuses a push that changes them. Make all the other changes in the run, including composite actions under `.github/actions/`. For each workflow file that the criteria above change, put the exact change as a `diff` block in the commit message body and in the PR description. The reviewer pushes it to the PR branch before the merge. In an Envoy run, this replaces the workflow-file part of the criteria above.",
-      "status": "pass",
-      "evidence": "git status --short -- .github is empty; the exact 3-file workflow patch is included as a fenced diff in the implementation commit body."
+      "evidence": "git status --short -- .github is empty; the exact 3-file workflow patch is included as a fenced diff in the implementation commit body.",
+      "id": 7,
+      "status": "pass"
     },
     {
-      "id": 8,
+      "blockedKind": "human",
       "criterion": "Verification: PR CI log shows that `actions/setup-node` resolved Node `24.x` from `package.json` (requires the reviewer to apply the workflow diff first; human-owned check).",
-      "status": "blocked",
-      "blockedKind": "human",
-      "evidence": "Requires the reviewer to apply the committed workflow diff and inspect the PR CI log for setup-node resolving Node 24.x; that CI run is outside this sandbox."
+      "evidence": "Requires the reviewer to apply the committed workflow diff and inspect the PR CI log for setup-node resolving Node 24.x; that CI run is outside this sandbox.",
+      "id": 8,
+      "status": "blocked"
     },
     {
-      "id": 9,
-      "criterion": "Verification: in a fresh checkout, `mise ls --current node` shows `24.x` from `package.json` (needs `idiomatic_version_file_enable_tools` to include `node`, which `ax doctor` sets after AI-5532; human-owned check).",
-      "status": "blocked",
       "blockedKind": "human",
-      "evidence": "Requires AI-5532/ax doctor configuration and a fresh-checkout mise ls --current node check; this human-owned verification is outside the run."
+      "criterion": "Verification: in a fresh checkout, `mise ls --current node` shows `24.x` from `package.json` (needs `idiomatic_version_file_enable_tools` to include `node`, which `ax doctor` sets after AI-5532; human-owned check).",
+      "evidence": "Requires AI-5532/ax doctor configuration and a fresh-checkout mise ls --current node check; this human-owned verification is outside the run.",
+      "id": 9,
+      "status": "blocked"
     }
   ]
 }

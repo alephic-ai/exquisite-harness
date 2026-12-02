@@ -1,1 +1,6 @@
-{"files":[{"changeType":"edit","path":"package.json"}],"taskTitles":["Declare Node 24 in devEngines.runtime and hand over the CI diffs"]}
+{
+  "files": [{ "changeType": "edit", "path": "package.json" }],
+  "taskTitles": [
+    "Declare Node 24 in devEngines.runtime and hand over the CI diffs"
+  ]
+}
