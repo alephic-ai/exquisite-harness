@@ -1,6 +1,6 @@
 {
   "createdAt": "2026-12-02T01:11:16.707Z",
-  "currentNodeId": "verify",
+  "currentNodeId": "ac_verify",
   "graphFile": "/vercel/sandbox/alephic-envoy/scripts/attractor/pipelines/ticket-complete.ir.json",
   "nodeStates": {
     "start": {
@@ -740,12 +740,26 @@
       },
       "retryCount": 0,
       "startedAt": "2026-12-02T01:22:34.427Z"
+    },
+    "verify": {
+      "completedAt": "2026-12-02T01:23:00.995Z",
+      "nodeId": "verify",
+      "outcome": "success",
+      "output": "Verification skipped: no verification command configured for this repository",
+      "outputCapture": {
+        "capturedLength": 76,
+        "lengthUnit": "utf16_code_units",
+        "originalLength": 76,
+        "truncated": false
+      },
+      "retryCount": 0,
+      "startedAt": "2026-12-02T01:23:00.972Z"
     }
   },
   "parallelBranches": {},
   "pipelineId": "ticket-complete-AI-5574",
   "status": "running",
-  "updatedAt": "2026-12-02T01:22:58.984Z",
+  "updatedAt": "2026-12-02T01:23:00.996Z",
   "variables": {
     "repo.defaultBranch": "main",
     "repo.fullName": "alephic-ai/exquisite-harness",
@@ -883,6 +897,19 @@
       "handler": "tool",
       "outcome": "success",
       "totalDurationMs": 24555,
+      "usage": {
+        "cacheReadTokens": 0,
+        "cacheWriteTokens": 0,
+        "costUsd": 0,
+        "inputTokens": 0,
+        "outputTokens": 0
+      },
+      "visits": 1
+    },
+    "verify": {
+      "handler": "tool",
+      "outcome": "success",
+      "totalDurationMs": 23,
       "usage": {
         "cacheReadTokens": 0,
         "cacheWriteTokens": 0,
