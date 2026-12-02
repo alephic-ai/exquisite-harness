@@ -1,6 +1,6 @@
 {
   "createdAt": "2026-12-02T01:11:16.707Z",
-  "currentNodeId": "verify_plan",
+  "currentNodeId": "plan_size_gate",
   "graphFile": "/vercel/sandbox/alephic-envoy/scripts/attractor/pipelines/ticket-complete.ir.json",
   "nodeStates": {
     "start": {
@@ -600,12 +600,26 @@
         "inputTokens": 78,
         "outputTokens": 43183
       }
+    },
+    "verify_plan": {
+      "completedAt": "2026-12-02T01:18:28.325Z",
+      "nodeId": "verify_plan",
+      "outcome": "success",
+      "output": "Plan found\nac.json valid\nplan-meta-draft.json validated (1 task titles, 1 files)",
+      "outputCapture": {
+        "capturedLength": 80,
+        "lengthUnit": "utf16_code_units",
+        "originalLength": 80,
+        "truncated": false
+      },
+      "retryCount": 0,
+      "startedAt": "2026-12-02T01:18:27.655Z"
     }
   },
   "parallelBranches": {},
   "pipelineId": "ticket-complete-AI-5574",
   "status": "running",
-  "updatedAt": "2026-12-02T01:18:25.492Z",
+  "updatedAt": "2026-12-02T01:18:28.326Z",
   "variables": {
     "repo.defaultBranch": "main",
     "repo.fullName": "alephic-ai/exquisite-harness",
@@ -658,6 +672,19 @@
         "costUsd": 2.2359724,
         "inputTokens": 78,
         "outputTokens": 43183
+      },
+      "visits": 1
+    },
+    "verify_plan": {
+      "handler": "tool",
+      "outcome": "success",
+      "totalDurationMs": 670,
+      "usage": {
+        "cacheReadTokens": 0,
+        "cacheWriteTokens": 0,
+        "costUsd": 0,
+        "inputTokens": 0,
+        "outputTokens": 0
       },
       "visits": 1
     }
